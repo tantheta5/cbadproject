@@ -1,0 +1,15 @@
+cd c:\Projects\cloned\PrivateBrain\backend
+python -m uvicorn main:app --port 8000 --reload
+
+
+cd c:\Projects\cloned\PrivateBrain\frontend
+npm run dev
+
+
+run docker-compose up -d --build, it will automatically spin up all three layers connected
+together:
+
+Frontend (Container mapping to port 5173)
+Backend API (Container mapping to port 8000 with the CHROMA_HOST=chroma flag automatically 
+passed)
+Chroma DB (The standalone standalone Docker server)

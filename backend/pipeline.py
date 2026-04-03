@@ -42,3 +42,19 @@ class Pipeline:
 
     def list_files(self):
         return list(self.active_documents)
+
+    def query(self, text, n_results=3):
+        try:
+            emb = self.embedder.embed_query(text)
+            results = self.vector.query([emb], n_results=n_results)
+            # Flatten documents and IDs from results
+            if not results["documents"] or not results["documents"][0]:
+                return []
+            
+            docs = results["documents"][0]
+            metas = results["ids"][0]
+            
+            return [{"id": m, "text": d} for m, d in zip(metas, docs)]
+        except Exception as e:
+            print("Query error:", e)
+            return []

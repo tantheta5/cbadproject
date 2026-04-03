@@ -1,0 +1,20 @@
+impact
+Traditional biology only studies what you can physically catch or culture. eDNA lets us detect organisms 
+just from the DNA they leave behind in water 
+so our system may be discovering species that have never even been named before.
+
+Instead of a rough count, we get a precise mathematical picture of an entire ecosystem — who's there, 
+how many, and how they relate to each other. Scientists can then build accurate models of how that ecosystem behaves.
+
+Every time our pipeline identifies a sequence, it adds to a growing library
+
+Traditional marine surveys require ships, divers, nets, and weeks at sea. Our pipeline needs a
+water sample and a sequencer. Same information, fraction of the cost.
+
+This pipeline can turn results around in days — and because it's software, 
+it scales to any number of samples without proportional cost increase.
+
+If an invasive species enters an ecosystem, we can detect its DNA in the water before it becomes a crisis
+Same for endangered species — we can track them without disturbing them.
+
+and also keeps monitoring, think of it as a health checkup for the ocean

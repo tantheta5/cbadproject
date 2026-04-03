@@ -16,3 +16,7 @@ class Embedder:
             chunk["embedding"] = embedding.tolist()
 
         return chunks
+
+    def embed_query(self, text):
+        embedding = self.model.encode([text], device=self.device, show_progress_bar=False)
+        return embedding[0].tolist()
